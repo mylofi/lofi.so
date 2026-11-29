@@ -1021,6 +1021,23 @@
 				"Categories": ["L", 2, 12, 43],
 				"Uses": null
 			}
+		},
+		{
+			"id": 87,
+			"fields": {
+				"Main_Category": 1,
+				"Title": "CostCompare",
+				"slug": "costcompare",
+				"author": "Dofun",
+				"url": "https://www.dofun.app/apps/costcompare/",
+				"icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/9b/8b/f29b8bcd-4db9-23a8-4a85-087fe9c07343/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+				"description": "An iPhone and iPad calculator for comparing total costs, including upfront prices, recurring expenses, extra fees and time costs. Calculations and saved comparisons stay on the device. No CostCompare account required; share a text summary or export a PDF. Current features are free.",
+				"Categories": [
+					"L",
+					38
+				],
+				"Uses": null
+			}
 		}
 	]
 }
