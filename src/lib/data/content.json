@@ -670,6 +670,13 @@
                         "icon": "https://gnocchi.club/android-chrome-512x512.png"
                     },
                     {
+                        "title": "Linear Cut List",
+                        "author": "Andrew master",
+                        "url": "https://cutlist-andrew-master.deed.page/?lang=en",
+                        "icon": "https://cutlist-andrew-master.deed.page/cutlist-icon.svg",
+                        "description": "Plan cuts for trim and other linear stock, including the width lost to the saw blade. The six-piece web trial calculates locally. The $9 downloadable planner works offline with millimetres or fractional inches and prints a cut list."
+                    },
+                    {
                         "title": "Obsidian",
                         "author": "Dyynalist inc",
                         "url": "https://obsidian.md",
