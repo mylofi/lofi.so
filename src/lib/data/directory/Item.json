@@ -1022,5 +1022,19 @@
 				"Uses": null
 			}
 		}
-	]
+,
+	{
+		"id": 87,
+		"fields": {
+			"Main_Category": 1,
+			"Title": "PdfWord",
+			"slug": "pdfword",
+			"author": "PdfWord",
+			"url": "https://pdfwordtools.pages.dev",
+			"icon": "https://pdfwordtools.pages.dev/assets/icons/icon-512.png",
+			"description": "61 free PDF tools that run 100% in your browser — except the 22 AI tools, which send only user-chosen text to Google AI (Gemini)",
+			"Categories": null,
+			"Uses": null
+		}
+	}]
 }
