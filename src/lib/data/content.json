@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "Lydie",
+                        "author": "Lars Salling",
+                        "url": "https://lydie.co",
+                        "icon": "https://lydie.co/apple-touch-icon.png",
+                        "description": "Open-source writing app for a folder of plain Markdown files on your disk, with Notion-style blocks and databases. No account needed locally; optional sync. Web and macOS, AGPL-3.0."
                     }
                 ]
             }
