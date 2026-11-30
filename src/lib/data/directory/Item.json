@@ -1021,6 +1021,20 @@
 				"Categories": ["L", 2, 12, 43],
 				"Uses": null
 			}
+		},
+		{
+			"id": 94,
+			"fields": {
+				"Main_Category": 1,
+				"Title": "Photos Under Limit",
+				"slug": "photos-under-limit",
+				"author": "2980553056370 on Gumroad",
+				"url": "https://2980553056370.gumroad.com/l/bwjzy",
+				"icon": "https://public-files.gumroad.com/j6bdxtwo4s60i4fscwjy930m1afu",
+				"description": "An offline photo compressor for desktop browsers. Choose a size limit in KB and convert JPEG, PNG or WebP photos to JPEGs on your device. Originals stay intact. Available in English and Traditional Chinese for a one-time US$3 purchase.",
+				"Categories": null,
+				"Uses": null
+			}
 		}
 	]
 }
