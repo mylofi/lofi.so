@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "Terndesk",
+                        "author": "Terndesk",
+                        "url": "https://terndesk.com",
+                        "icon": "https://terndesk.com/icon-512.png",
+                        "description": "Keyboard-first desktop email app with a built-in CLI for Gmail, Outlook and IMAP. Your mail stays on your own computer; no Terndesk server sees it."
                     }
                 ]
             }
