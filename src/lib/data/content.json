@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "Hanzilla Local-First B2B Tools",
+                        "author": "Hanzi Li",
+                        "url": "https://tools.hanzilla.co",
+                        "icon": "https://avatars.githubusercontent.com/u/96609857?v=4",
+                        "description": "Privacy-first browser-local finance, accounting, and compliance utilities (bank statement PDF-to-QBO/Xero, ASC 842 leases, 13-week cash flow, CRE rent roll NOI, zero-PHI superbills) with zero file uploads and MIT-licensed offline CLI companions."
                     }
                 ]
             }
