@@ -1021,6 +1021,20 @@
 				"Categories": ["L", 2, 12, 43],
 				"Uses": null
 			}
+		},
+		{
+			"id": 87,
+			"fields": {
+				"Main_Category": 1,
+				"Title": "Settlement Split",
+				"slug": "settlement-split",
+				"author": "deanjo",
+				"url": "https://settlement-split.netlify.app/",
+				"icon": "https://raw.githubusercontent.com/deanjo/settlement-split-demo/main/preview.png",
+				"description": "Offline browser worksheet for two partners to split verified settlement proceeds. Import signed net entries from CSV, account for refunds and fees, choose an agreed percentage split, and export each partner’s statement. Data stays on the device. Downloadable HTML tool, USD 12 once. The public demo uses synthetic data.",
+				"Categories": ["L", 38],
+				"Uses": null
+			}
 		}
 	]
 }
