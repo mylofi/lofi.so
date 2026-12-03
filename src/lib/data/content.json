@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "Weft",
+                        "author": "Ria Fifield",
+                        "url": "https://wefthours.com",
+                        "icon": "https://wefthours.com/apple-touch-icon.png",
+                        "description": "Local-first time tracking and invoicing in the browser for freelancers and small studios. Stored on-device in IndexedDB, works offline, no account, exports typeset PDFs and ZUGFeRD/XRechnung e-invoices."
                     }
                 ]
             }
