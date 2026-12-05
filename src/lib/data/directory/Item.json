@@ -1021,6 +1021,20 @@
 				"Categories": ["L", 2, 12, 43],
 				"Uses": null
 			}
+		},
+		{
+			"id": 87,
+			"fields": {
+				"Main_Category": 1,
+				"Title": "Simply Finance",
+				"slug": "simply-finance",
+				"author": "Jerico Pulvera",
+				"url": "https://simplyfinance.app/",
+				"icon": "https://simplyfinance.app/favicon.svg",
+				"description": "Free offline budgeting and expense tracking for iPhone, iPad, and Android. The app keeps the ledger on the device, supports CSV import, and offers optional end-to-end encrypted sync through SimplySync.",
+				"Categories": ["L", 38],
+				"Uses": null
+			}
 		}
 	]
 }
