@@ -755,7 +755,7 @@
                         "author": "ToolBerry",
                         "url": "https://toolberry.net/",
                         "icon": "https://toolberry.net/icons/favicon-32x32.png",
-                        "description": "Field service app for small trade businesses. Each device keeps the whole workspace in SQLite, works with no signal, and a crew syncs field by field through the owner's own Dropbox. No account needed."
+                        "description": "Field service app for trade businesses. Each device keeps the whole workspace in SQLite, works with no signal, and a crew syncs field by field through the owner's own Dropbox. No account needed."
                     }
                 ]
             }
