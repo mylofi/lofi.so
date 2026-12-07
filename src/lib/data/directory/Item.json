@@ -1021,6 +1021,20 @@
 				"Categories": ["L", 2, 12, 43],
 				"Uses": null
 			}
+		},
+		{
+			"id": 87,
+			"fields": {
+				"Main_Category": 1,
+				"Title": "Reconcile",
+				"slug": "reconcile",
+				"author": "Israel Diego",
+				"url": "https://reconcile-spreadsheet-review.idiego612.chatgpt.site/",
+				"icon": "https://reconcile-spreadsheet-review.idiego612.chatgpt.site/assets/customer-id-review.jpg",
+				"description": "Local browser tool for reviewing invoice and payment exceptions from XLSX, CSV, TSV, or pasted tables by shared reference IDs, with original-row evidence and CSV/JSON exports.",
+				"Categories": ["L", 37, 38],
+				"Uses": null
+			}
 		}
 	]
 }
