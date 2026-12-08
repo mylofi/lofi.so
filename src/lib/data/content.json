@@ -749,7 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
-                    }
+                    },
+                    {
+                        "title": "Kerno",
+                        "author": "Pavel Belov",
+                        "url": "https://readkerno.com/",
+                        "icon": "https://readkerno.com/icons/icon-192.png"
+					}
                 ]
             }
         ]
