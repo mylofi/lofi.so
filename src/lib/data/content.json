@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "Polery",
+                        "author": "Polery",
+                        "url": "https://polery.com",
+                        "icon": "https://polery.com/icons/icon-192.png",
+                        "description": "Local-first browser Office suite for Word, Excel, PowerPoint, Markdown, PDFs, and block docs stored on-device in IndexedDB, with byte-preserving OOXML patching and a local CRC-32 verifier."
                     }
                 ]
             }
