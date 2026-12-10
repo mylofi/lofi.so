@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "Keep",
+                        "author": "SandersTek",
+                        "url": "https://github.com/sanderstekworkplace-blip/STEK-Keep",
+                        "icon": "https://raw.githubusercontent.com/sanderstekworkplace-blip/STEK-Keep/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+                        "description": "Roleplay and companion chat for adults. Chats and memories live in an encrypted vault on your device; bring your own model or a local model server."
                     }
                 ]
             }
