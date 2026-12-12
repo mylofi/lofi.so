@@ -1021,6 +1021,20 @@
 				"Categories": ["L", 2, 12, 43],
 				"Uses": null
 			}
+		},
+		{
+			"id": 87,
+			"fields": {
+				"Main_Category": 1,
+				"Title": "Sylas",
+				"slug": "sylas",
+				"author": "Zephony",
+				"url": "https://getsylas.com/",
+				"icon": "https://getsylas.com/brand/sylas-favicon.svg",
+				"description": "A Company OS that brings your team, company knowledge and AI into one workspace. Downloaded documents and spreadsheets are ordinary files you can open and edit offline. Sylas syncs shared files across the team through Sylas Cloud.",
+				"Categories": ["L", 2],
+				"Uses": null
+			}
 		}
 	]
 }
