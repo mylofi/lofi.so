@@ -317,6 +317,13 @@
 								"author": "Amazon Web Services",
 								"url": "https://docs.amplify.aws/lib/datastore/getting-started/q/platform/js/",
 								"icon": "https://d0.awsstatic.com/logos/powered-by-aws-white.png"
+							},
+							{
+								"title": "Kolo",
+								"author": "Ciranda",
+								"url": "https://docs.kolo.ciranda.dev/",
+								"icon": "https://kolo.ciranda.dev/icon.svg",
+								"tag": "P2P Networking"
 							}
 						]
 					},
