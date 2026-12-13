@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "Myna",
+                        "author": "Ciranda",
+                        "url": "https://myna.ciranda.dev",
+                        "icon": "https://myna.ciranda.dev/favicon.ico",
+                        "description": "Post a video once to YouTube, TikTok, LinkedIn, Instagram, Facebook, Bluesky and X from your own computer, using your own platform keys. Open source (AGPL-3.0), with peer-to-peer sync between your devices."
                     }
                 ]
             }
