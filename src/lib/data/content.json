@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "KeepThread",
+                        "author": "Jackie Ding",
+                        "url": "https://keepthread.jianlanzhiwei.com",
+                        "icon": "https://keepthread.jianlanzhiwei.com/icon.png",
+                        "description": "100% local browser extension (Chrome, Firefox & Edge) that indexes local Obsidian Markdown notes and AI chats in on-device IndexedDB for zero-MCP @Vault recall and lossless in-place File System Access API sync without overwriting handwritten notes."
                     }
                 ]
             }
