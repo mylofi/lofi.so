@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "Mimir",
+                        "author": "Geffrey van der Bos",
+                        "url": "https://justmimir.com",
+                        "icon": "https://assets.justmimir.com/favicon-northern-lights.png",
+                        "description": "A calm, opinionated local-first outliner: bullets, wikilinks, and a daily journal."
                     }
                 ]
             }
