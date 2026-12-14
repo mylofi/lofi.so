@@ -693,6 +693,12 @@
                         "url": "https://tender.run/",
                         "icon": "https://tender.run/logo.svg"
                     },
+					{
+			"title": "LegalBates",
+			"author": "Faisal Hassan",
+			"url": "https://www.legalbates.com",
+			"icon": "https://www.legalbates.com/favicon.ico"
+		},
                     {
                         "title": "Legend",
                         "author": "Jay Meistrich",
