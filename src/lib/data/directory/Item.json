@@ -1021,6 +1021,20 @@
 				"Categories": ["L", 2, 12, 43],
 				"Uses": null
 			}
+		},
+		{
+			"id": 87,
+			"fields": {
+				"Main_Category": 1,
+				"Title": "Toxvas",
+				"slug": "toxvas",
+				"author": "Keshav Saini",
+				"url": "https://toxvas.space",
+				"icon": "https://toxvas.space/favicon.ico",
+				"description": "An infinite canvas for Mac where every card is a plain Markdown file in a folder you pick — no account, no cloud, no telemetry. Ships a CLI + MCP server so an AI agent can read and write the workspace with the app closed, and every outside change surfaces one card at a time to accept or discard.",
+				"Categories": ["L", 2, 12],
+				"Uses": null
+			}
 		}
 	]
 }
