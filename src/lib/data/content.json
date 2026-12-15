@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "Sumi",
+                        "author": "Berzan Mikaili",
+                        "url": "https://sumi.mikaili.io",
+                        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/e6/e7/82e6e72b-f6d9-3f9b-b8e0-efad48cbc00b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+                        "description": "Outliner for Mac, iPhone and iPad. Opens a Logseq graph or Obsidian vault folder in place, as plain Markdown files. Works offline, no account."
                     }
                 ]
             }
