@@ -749,6 +749,11 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "LiveIndex",
+                        "author": "Nazeeh Abdul-Hadi",
+                        "url": "https://github.com/nazeeh111/LiveIndex"
                     }
                 ]
             }
