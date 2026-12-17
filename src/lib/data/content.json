@@ -317,6 +317,12 @@
 								"author": "Amazon Web Services",
 								"url": "https://docs.amplify.aws/lib/datastore/getting-started/q/platform/js/",
 								"icon": "https://d0.awsstatic.com/logos/powered-by-aws-white.png"
+							},
+							{
+								"title": "HoldSend",
+								"author": "Zyaku",
+								"url": "https://github.com/zyakuhq/holdsend",
+								"icon": "https://github.com/zyakuhq.png"
 							}
 						]
 					},
