@@ -735,7 +735,7 @@
                         "author": "Koru contributors",
                         "url": "https://www.koru.do",
                         "icon": "https://www.koru.do/icon.png",
-                        "description": "Local-first desktop workspace for notes, docs and files. Open source (MPL-2.0), no account required, Windows and macOS."
+                        "description": "Local-first desktop workspace for notes, docs and files. Open source (MPL-2.0), no account required, Windows and macOS, made in Europe."
                     },
                     {
                         "title": "AFFiNE",
@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "memozero",
+                        "author": "SK Thinking Ltd",
+                        "url": "https://memozero.io/en/",
+                        "icon": "https://memozero.io/favicon-96x96.png",
+                        "description": "Desktop transcription app with an editor for confidential conversations. Recordings and transcripts are processed 100% offline on your computer, no graphics card required. Windows and macOS, made in Europe."
                     }
                 ]
             }
