@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "UrBudget",
+                        "author": "Ahmad Horanieh & contributors",
+                        "url": "https://urbudget.app/",
+                        "icon": "https://urbudget.app/img/icon-192.png",
+                        "description": "Open-source envelope budgeting for desktop and mobile. Budgets live on your device and work offline, with optional encrypted sync."
                     }
                 ]
             }
