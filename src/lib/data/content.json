@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "Jamlo",
+                        "author": "Jackie Ding",
+                        "url": "https://jamlo.app",
+                        "icon": "https://jamlo.app/assets/jamlo-icon.jpg",
+                        "description": "Local-first music practice studio and 4-stem AI separator (WASM/WebGPU in browser + native Rust/CoreAudio desktop + iOS/Android) with zero audio uploads."
                     }
                 ]
             }
