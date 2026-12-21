@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "Local 365",
+                        "author": "Vinsoft Devlab",
+                        "url": "https://local365.app",
+                        "icon": "https://local365.app/img/icon-192.png",
+                        "description": "Browser office suite for Word, Excel and PowerPoint files. Files open and save on-device with no upload or account, and it works offline after the first visit."
                     }
                 ]
             }
