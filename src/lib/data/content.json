@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "PupReel",
+                        "author": "Song Kim, LLC",
+                        "url": "https://songkim.org/pupreel/",
+                        "icon": "https://songkim.org/pupreel/icon.png",
+                        "description": "Android pet diary that keeps photos, videos and notes on the device. Works offline with ZIP export and optional sync through a folder you choose."
                     }
                 ]
             }
