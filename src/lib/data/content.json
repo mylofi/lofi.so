@@ -295,11 +295,11 @@
 								"icon": "https://vlcn.io/assets/isometrics/box-only-trimmed.png"
 							},
 							{
-                                "title": "y-jsflow",
-                                "author": "Precisit (jsflow)",
-                                "url": "https://github.com/precisit/y-jsflow",
-                                "icon": "https://jsflow.com/favicon.svg"
-                            },
+								"title": "y-jsflow",
+								"author": "Precisit (jsflow)",
+								"url": "https://github.com/precisit/y-jsflow",
+								"icon": "https://jsflow.com/favicon.svg"
+							},
 							{
 								"title": "Y-Sweet",
 								"author": "Jamsocket team",
