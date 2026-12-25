@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "DailyVox",
+                        "author": "Karthikeyan NG",
+                        "url": "https://getdailyvox.com/?utm_source=lofi.so&utm_medium=listing",
+                        "icon": "https://getdailyvox.com/app-icon.png",
+                        "description": "Voice journal for iPhone, iPad and Android. Speech is transcribed on the device and entries stay on the phone, with no account and no server."
                     }
                 ]
             }
