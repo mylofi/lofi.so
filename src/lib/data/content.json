@@ -682,6 +682,12 @@
                         "icon": "https://kinopio.club/logo.png"
                     },
                     {
+                        "title": "StatementLocal",
+                        "author": "StatementLocal",
+                        "url": "https://statementlocal.app/",
+                        "icon": "https://statementlocal.app/favicon-96x96.png"
+                    },
+                    {
                         "title": "Strut.io",
                         "author": "Strut contributors",
                         "url": "https://strut.io",
