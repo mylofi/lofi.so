@@ -632,7 +632,12 @@
             },
             {
                 "title": "Apps to try",
-                "items": [
+                "items": [{
+    "title": "Linenbook",
+    "author": "Khaled Shehadeh",
+    "url": "https://linenbook.pages.dev",
+    "icon": "https://linenbook.pages.dev/icon.svg"
+},
                     {
                         "title": "Actual",
                         "author": "James Long & contributors",
