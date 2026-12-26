@@ -646,6 +646,13 @@
                         "icon": "https://agregore.mauve.moe/icon.svg"
                     },
                     {
+                        "title": "Anchoris",
+                        "author": "Anchoris",
+                        "url": "https://anchoris.app/",
+                        "icon": "https://anchoris.app/favicon.svg",
+                        "description": "A local-first workspace for Mac project folders. Keep Markdown notes, PDFs, spreadsheets, and captured web pages together, search them locally, and revisit earlier versions. Optional AI uses selected project context."
+                    },
+                    {
                         "title": "Bangle.io",
                         "author": "Kushan Joshi",
                         "url": "https://bangle.io",
