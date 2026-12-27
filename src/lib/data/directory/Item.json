@@ -1021,6 +1021,20 @@
 				"Categories": ["L", 2, 12, 43],
 				"Uses": null
 			}
+		},
+		{
+			"id": 95,
+			"fields": {
+				"Main_Category": 1,
+				"Title": "Safeclip",
+				"slug": "safeclip",
+				"author": "Zach McNair",
+				"url": "https://safeclip.io",
+				"icon": "https://www.safeclip.io/logo-safeclip-icon-avatar-blue.png",
+				"description": "Safeclip is a desktop app for Mac, Windows, and Linux. It records meetings, transcribes locally, labels speakers, writes structured notes, and exports clips on your device, with no meeting bots. Free to download, with no account required.",
+				"Categories": ["L", 2],
+				"Uses": null
+			}
 		}
 	]
 }
