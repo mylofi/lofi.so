@@ -1021,6 +1021,20 @@
 				"Categories": ["L", 2, 12, 43],
 				"Uses": null
 			}
+		},
+		{
+			"id": 87,
+			"fields": {
+				"Main_Category": 1,
+				"Title": "Take Dictation",
+				"slug": "take-dictation",
+				"author": "Shifted Music LLC",
+				"url": "https://takedictation.com/",
+				"icon": "https://takedictation.com/app-icon.png",
+				"description": "Dictate into Mac apps with on-device speech recognition and cleanup. Audio and transcripts stay on the Mac. Requires Apple silicon and macOS 26 or later.",
+				"Categories": null,
+				"Uses": null
+			}
 		}
 	]
 }
