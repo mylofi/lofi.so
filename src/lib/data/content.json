@@ -749,7 +749,14 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
-                    }
+                    },
+					{
+						    "title": "OneSmallIf Local Tools",
+						    "author": "OneSmallIf Software LLC",
+						    "url": "https://tools.onesmallif.com",
+						    "icon": "https://tools.onesmallif.com/favicon.svg",
+						    "description": "Free browser-side utilities for PDFs, invoices, calendars, and images. Files stay on your device; no account or uploads."
+					}
                 ]
             }
         ]
