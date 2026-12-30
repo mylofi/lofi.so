@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "Cohentis",
+                        "author": "Geert Barandat",
+                        "url": "https://cohentis.com",
+                        "icon": "https://cohentis.com/assets/img/favicon.svg",
+                        "description": "Change and portfolio management app that runs in the browser without an account. All work is stored in a file on the user's own device; change agents receive a mission file and send it back as a file."
                     }
                 ]
             }
