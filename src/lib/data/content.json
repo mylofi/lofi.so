@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "Finrowly",
+                        "author": "Leo Wong",
+                        "url": "https://finrowly.com",
+                        "icon": "https://img.finrowly.com/s_133q586r5o230j/icon-192.280c4b4761.png",
+                        "description": "Bank statement PDF to Excel or CSV, parsed in the browser. The PDF is read on-device and never uploaded; converting one or two statements needs no account."
                     }
                 ]
             }
