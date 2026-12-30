@@ -317,6 +317,13 @@
 								"author": "Amazon Web Services",
 								"url": "https://docs.amplify.aws/lib/datastore/getting-started/q/platform/js/",
 								"icon": "https://d0.awsstatic.com/logos/powered-by-aws-white.png"
+							},
+							{
+								"title": "GoTipe collaboration",
+								"author": "GoTipe contributors",
+								"url": "https://gotipe.com/docs/collaboration/overview/",
+								"icon": "https://gotipe.com/icon.png",
+								"tag": "MIT packages"
 							}
 						]
 					},
