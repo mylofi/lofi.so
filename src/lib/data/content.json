@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "DESIGN:OS Studio",
+                        "author": "Jang Trinh",
+                        "url": "https://jangtrinh.github.io/design-os-studio/",
+                        "icon": "https://github.com/jangtrinh.png",
+                        "description": "Free native desktop interface design editor. Opens and edits local .fig files offline, by hand or with AI agents through a local MCP server. Source-available under PolyForm Shield."
                     }
                 ]
             }
