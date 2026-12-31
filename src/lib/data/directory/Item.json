@@ -10,7 +10,10 @@
 				"url": "https://jazz.tools/",
 				"icon": "https://jazz.tools/favicon.ico",
 				"description": "Jazz Tools provides a suite of tools for building local-first applications with seamless sync capabilities.",
-				"Categories": ["L", 41],
+				"Categories": [
+					"L",
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -24,7 +27,10 @@
 				"url": "https://electric-sql.com",
 				"icon": "https://raw.githubusercontent.com/electric-sql/meta/main/identity/ElectricSQL-icon-light-trans.svg",
 				"description": "Sync little subsets of your Postgres data into local apps and services.",
-				"Categories": ["L", 39],
+				"Categories": [
+					"L",
+					39
+				],
 				"Uses": null
 			}
 		},
@@ -38,7 +44,12 @@
 				"url": "https://www.powersync.com",
 				"icon": "https://journeyapps.com/assets/images/powersync-logo-icon.png",
 				"description": "Sync engine for building local-first apps with instantly-responsive UI/UX and simplified state transfer. Connects to Postgres, MongoDB and MySQL backend databases.",
-				"Categories": ["L", 37, 41, 40],
+				"Categories": [
+					"L",
+					37,
+					41,
+					40
+				],
 				"Uses": null
 			}
 		},
@@ -52,7 +63,11 @@
 				"url": "https://actualbudget.org",
 				"icon": "https://avatars.githubusercontent.com/u/37879538?s=200&v=4",
 				"description": "Actual | Actual Budget Documentation",
-				"Categories": ["L", 37, 38],
+				"Categories": [
+					"L",
+					37,
+					38
+				],
 				"Uses": null
 			}
 		},
@@ -66,7 +81,12 @@
 				"url": "https://www.evolu.dev",
 				"icon": "https://avatars.githubusercontent.com/u/56556353?s=500&v=4",
 				"description": "Evolu - Local-First Platform Designed for Privacy, Ease of Use, and No Vendor Lock-In – Evolu",
-				"Categories": ["L", 37, 39, 40],
+				"Categories": [
+					"L",
+					37,
+					39,
+					40
+				],
 				"Uses": null
 			}
 		},
@@ -80,7 +100,11 @@
 				"url": "https://automerge.org",
 				"icon": "https://avatars.githubusercontent.com/u/29780209?s=500&v=4",
 				"description": "Automerge is a library of data structures for building collaborative applications.",
-				"Categories": ["L", 37, 40],
+				"Categories": [
+					"L",
+					37,
+					40
+				],
 				"Uses": null
 			}
 		},
@@ -94,7 +118,10 @@
 				"url": "https://museapp.com",
 				"icon": "https://museapp.com/assets/media/muse_mono_black.svg",
 				"description": "Muse is a canvas for thinking that helps you get clarity on things that matter. Think in private or collaborate with others. Available for iPad and Mac.",
-				"Categories": ["L", 2],
+				"Categories": [
+					"L",
+					2
+				],
 				"Uses": null
 			}
 		},
@@ -108,7 +135,10 @@
 				"url": "https://tweek.so",
 				"icon": "https://tweek.so/icons/favicon.ico",
 				"description": "Tweek is a FREE personal and shared to do list app to organize your tasks and collaborate on them online with your team or family. It provides a weekly calendar view mode and a reminder app. Tweek is an online daily and weekly planner that boosts your productivity to the best level. Instantly plan and organize your week todos!",
-				"Categories": ["L", 43],
+				"Categories": [
+					"L",
+					43
+				],
 				"Uses": null
 			}
 		},
@@ -122,8 +152,14 @@
 				"url": "https://figwealth.io",
 				"icon": "https://figwealth.io/assets/favicon/apple-touch-icon.png",
 				"description": "Fig allows freelancers like you to manage your finances, while saving for retirement. Our platform includes retirement plans, including Solo401k & IRA's, as well as expense management tools for day-to-day finances.",
-				"Categories": ["L", 38],
-				"Uses": ["L", 6]
+				"Categories": [
+					"L",
+					38
+				],
+				"Uses": [
+					"L",
+					6
+				]
 			}
 		},
 		{
@@ -136,7 +172,12 @@
 				"url": "https://tinybase.org",
 				"icon": "https://tinybase.org/favicon.svg",
 				"description": "The reactive data store for local-first apps.",
-				"Categories": ["L", 37, 40, 39],
+				"Categories": [
+					"L",
+					37,
+					40,
+					39
+				],
 				"Uses": null
 			}
 		},
@@ -150,8 +191,15 @@
 				"url": "https://github.com/tinyplex/tinyhub",
 				"icon": "https://tinyhub.org/favicon.svg",
 				"description": "A local-first GitHub client, built in public. Contribute to tinyplex/tinyhub development by creating an account on GitHub.",
-				"Categories": ["L", 37, 1],
-				"Uses": ["L", 8]
+				"Categories": [
+					"L",
+					37,
+					1
+				],
+				"Uses": [
+					"L",
+					8
+				]
 			}
 		},
 		{
@@ -164,7 +212,11 @@
 				"url": "https://www.tangentnotes.com",
 				"icon": "https://www.tangentnotes.com/favicon.svg",
 				"description": "Tangent Notes",
-				"Categories": ["L", 37, 2],
+				"Categories": [
+					"L",
+					37,
+					2
+				],
 				"Uses": null
 			}
 		},
@@ -178,7 +230,10 @@
 				"url": "https://obsidian.md",
 				"icon": "https://obsidian.md/apple-touch-icon.png",
 				"description": "Obsidian is the private and flexible note-taking app that adapts to the way you think.",
-				"Categories": ["L", 2],
+				"Categories": [
+					"L",
+					2
+				],
 				"Uses": null
 			}
 		},
@@ -192,7 +247,15 @@
 				"url": "https://anytype.io",
 				"icon": "https://anytype.io/apple-touch-icon.png",
 				"description": "for those who celebrate trust & autonomy.",
-				"Categories": ["L", 2, 1, 37, 42, 43, 12],
+				"Categories": [
+					"L",
+					2,
+					1,
+					37,
+					42,
+					43,
+					12
+				],
 				"Uses": null
 			}
 		},
@@ -206,7 +269,13 @@
 				"url": "https://acreom.com",
 				"icon": "https://acreom.com/favicon.ico",
 				"description": "acreom is the integrated markdown knowledge base with tasks. Your personal daily driver for your dev workflow.",
-				"Categories": ["L", 37, 2, 43, 12],
+				"Categories": [
+					"L",
+					37,
+					2,
+					43,
+					12
+				],
 				"Uses": null
 			}
 		},
@@ -220,7 +289,12 @@
 				"url": "https://logseq.com",
 				"icon": "https://asset.logseq.com/static/img/logo.png",
 				"description": "A privacy-first, open-source platform for knowledge management and collaboration.",
-				"Categories": ["L", 37, 2, 12],
+				"Categories": [
+					"L",
+					37,
+					2,
+					12
+				],
 				"Uses": null
 			}
 		},
@@ -234,7 +308,10 @@
 				"url": "https://onlook.dev",
 				"icon": "https://framerusercontent.com/images/lpmCNiuYoiviK2nVja6Wt64Q.png",
 				"description": "The power of Figma for your own app. Onlook lets you edit your React app and write your changes back to code in real-time. Download the open-source, local-first desktop app today.",
-				"Categories": ["L", 37],
+				"Categories": [
+					"L",
+					37
+				],
 				"Uses": null
 			}
 		},
@@ -248,7 +325,13 @@
 				"url": "https://affine.pro",
 				"icon": "https://affine.pro/favicon-96.png",
 				"description": "The universal editor that lets you work, play, present or create just about anything.",
-				"Categories": ["L", 37, 2, 1, 43],
+				"Categories": [
+					"L",
+					37,
+					2,
+					1,
+					43
+				],
 				"Uses": null
 			}
 		},
@@ -262,7 +345,11 @@
 				"url": "https://tender.run",
 				"icon": "https://tender.run/favicon.ico",
 				"description": "Tender is an inbox-zero spending tracker app that's fast, simple, and secure.",
-				"Categories": ["L", 37, 38],
+				"Categories": [
+					"L",
+					37,
+					38
+				],
 				"Uses": null
 			}
 		},
@@ -276,7 +363,10 @@
 				"url": "https://dexie.org/cloud/",
 				"icon": "https://avatars.githubusercontent.com/u/32483223?s=128&v=4",
 				"description": "The easiest way to use IndexedDB. A lightweight, minimalistic wrapper that provides a straightforward API for developers using IndexedDB.",
-				"Categories": ["L", 41],
+				"Categories": [
+					"L",
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -290,7 +380,10 @@
 				"url": "https://github.com/dexie/Dexie.js",
 				"icon": "https://avatars.githubusercontent.com/u/32483223?s=500&v=4",
 				"description": "The easiest way to use IndexedDB. A lightweight, minimalistic wrapper that provides a straightforward API for developers using IndexedDB.",
-				"Categories": ["L", 39],
+				"Categories": [
+					"L",
+					39
+				],
 				"Uses": null
 			}
 		},
@@ -304,7 +397,11 @@
 				"url": "https://dxos.org",
 				"icon": "https://avatars.githubusercontent.com/u/57182821?s=200&v=4",
 				"description": "The Decentralized Operating System",
-				"Categories": ["L", 39, 41],
+				"Categories": [
+					"L",
+					39,
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -318,7 +415,11 @@
 				"url": "https://dat-ecosystem.org/",
 				"icon": "https://raw.githubusercontent.com/dat-ecosystem/organization/main/assets/logo%20%26%20visuals%20final/logo/Dat%20Ecosystem%20-%20Logo%20Design%20-%202022%20-%2002-04.svg",
 				"description": "dat-ecosystem is a post-web p2p community of projects - Most projects are self funded. Some of the projects contribute maintainance and development to core pieces of the Dat ecosystem while others create high level applications built on top of p2p protocols.",
-				"Categories": ["L", 39, 41],
+				"Categories": [
+					"L",
+					39,
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -332,7 +433,10 @@
 				"url": "https://liveblocks.io/",
 				"icon": "https://liveblocks.io/favicon.svg",
 				"description": "Ship features like comments, notifications, a text editor, or build any collaborative experience in days, not months. Engage users, fuel creativity, and drive growth. Finally.",
-				"Categories": ["L", 39],
+				"Categories": [
+					"L",
+					39
+				],
 				"Uses": null
 			}
 		},
@@ -346,7 +450,10 @@
 				"url": "https://use-fireproof.com/",
 				"icon": "https://fireproof.storage/static/img/flame.svg",
 				"description": "Simplify your application state with Fireproof.",
-				"Categories": ["L", 39],
+				"Categories": [
+					"L",
+					39
+				],
 				"Uses": null
 			}
 		},
@@ -360,7 +467,10 @@
 				"url": "https://gun.eco",
 				"icon": "https://gun.eco/icons/icon-48x48.png?v=dfecf3c0fa09798b200a8a8b9fa0f172",
 				"description": "Decentralized Database",
-				"Categories": ["L", 39],
+				"Categories": [
+					"L",
+					39
+				],
 				"Uses": null
 			}
 		},
@@ -374,7 +484,10 @@
 				"url": "https://www.instantdb.com",
 				"icon": "https://www.instantdb.com/img/icon/apple-touch-icon-152x152.png",
 				"description": "We make you productive by giving your frontend a real-time database.",
-				"Categories": ["L", 39],
+				"Categories": [
+					"L",
+					39
+				],
 				"Uses": null
 			}
 		},
@@ -388,7 +501,11 @@
 				"url": "https://m-ld.org/",
 				"icon": "https://m-ld.org/m-ld.inverse.svg",
 				"description": "m-ld",
-				"Categories": ["L", 39, 41],
+				"Categories": [
+					"L",
+					39,
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -402,7 +519,13 @@
 				"url": "https://nextgraph.org/",
 				"icon": "https://nextgraph.org/favicon.svg",
 				"description": "Features a social network, shared documents, productivity tools, an app store, and more! You can use NextGraph for free. It is decentralized, resilient, secure, private and encrypted. You own your data and software! Developers can build new web3.0 local-first apps with our open source framework, based on open standards, with CRDTs, E2EE, Semantic Web, RDF, SPARQL, JSON, Markdown, Svelte, React, JavaScript, Rust, etc... ActivityPub and Solid compatible",
-				"Categories": ["L", 39, 41, 42, 37],
+				"Categories": [
+					"L",
+					39,
+					41,
+					42,
+					37
+				],
 				"Uses": null
 			}
 		},
@@ -416,7 +539,10 @@
 				"url": "https://pouchdb.com",
 				"icon": "https://pouchdb.com/static/favicon.ico",
 				"description": "PouchDB, the JavaScript Database that Syncs!",
-				"Categories": ["L", 39],
+				"Categories": [
+					"L",
+					39
+				],
 				"Uses": null
 			}
 		},
@@ -430,7 +556,10 @@
 				"url": "https://remotestorage.io",
 				"icon": "https://remotestorage.io/logo.svg",
 				"description": "An open protocol for per-user storage on the Web",
-				"Categories": ["L", 39],
+				"Categories": [
+					"L",
+					39
+				],
 				"Uses": null
 			}
 		},
@@ -444,7 +573,10 @@
 				"url": "https://rxdb.info",
 				"icon": "https://rxdb.info/files/logo/logo.svg",
 				"description": "RxDB is a fast, local-first NoSQL-database for JavaScript Applications like Websites, hybrid Apps, Electron-Apps, Progressive Web Apps and Node.js",
-				"Categories": ["L", 39],
+				"Categories": [
+					"L",
+					39
+				],
 				"Uses": null
 			}
 		},
@@ -458,7 +590,10 @@
 				"url": "https://signaldb.js.org",
 				"icon": "https://signaldb.js.org/logo.svg",
 				"description": "SignalDB is a reactive, local-first JavaScript database with real-time sync, Optimistic UI and signal-based reactivity",
-				"Categories": ["L", 39],
+				"Categories": [
+					"L",
+					39
+				],
 				"Uses": null
 			}
 		},
@@ -472,7 +607,10 @@
 				"url": "https://syncedstore.org",
 				"icon": "https://github.githubassets.com/favicons/favicon-dark.svg",
 				"description": "SyncedStore - Javascript CRDT based real-time sync",
-				"Categories": ["L", 39],
+				"Categories": [
+					"L",
+					39
+				],
 				"Uses": null
 			}
 		},
@@ -486,7 +624,10 @@
 				"url": "https://zero.rocicorp.dev",
 				"icon": "https://i.ibb.co/gnNWF6s/Zero.png",
 				"description": "Zero is a new kind of sync engine powered by queries. Rather than syncing entire tables, you write queries directly in your client code that can access the entire backend database. Zero caches query data locally and reuses it automatically, making almost all queries instant while falling back to the server when needed.",
-				"Categories": ["L", 41],
+				"Categories": [
+					"L",
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -500,7 +641,10 @@
 				"url": "https://triplit.dev",
 				"icon": "https://triplit.dev/favicon.ico",
 				"description": "Triplit is a complete solution to data persistence, state management, and realtime synchronization for web applications that want to go fast.",
-				"Categories": ["L", 39],
+				"Categories": [
+					"L",
+					39
+				],
 				"Uses": null
 			}
 		},
@@ -514,7 +658,11 @@
 				"url": "https://verdant.dev",
 				"icon": "https://verdant.dev/favicon-32x32.png",
 				"description": "Verdant",
-				"Categories": ["L", 39, 41],
+				"Categories": [
+					"L",
+					39,
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -528,7 +676,11 @@
 				"url": "https://vlcn.io",
 				"icon": "https://vlcn.io/assets/isometrics/box-only-trimmed.png",
 				"description": "Make collaborative, multiplayer or local-first applications",
-				"Categories": ["L", 39, 41],
+				"Categories": [
+					"L",
+					39,
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -542,7 +694,10 @@
 				"url": "https://watermelondb.dev",
 				"icon": "https://raw.githubusercontent.com/Nozbe/WatermelonDB/master/assets/icon128x128.png",
 				"description": "WatermelonDB",
-				"Categories": ["L", 39],
+				"Categories": [
+					"L",
+					39
+				],
 				"Uses": null
 			}
 		},
@@ -556,7 +711,11 @@
 				"url": "https://github.com/dmotz/trystero",
 				"icon": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Font_Awesome_5_solid_handshake.svg",
 				"description": "✨🤝✨ Build instant multiplayer webapps, no server required — Magic WebRTC matchmaking over BitTorrent, Nostr, MQTT, IPFS, Supabase, and Firebase - dmotz/trystero",
-				"Categories": ["L", 39, 41],
+				"Categories": [
+					"L",
+					39,
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -570,7 +729,10 @@
 				"url": "https://docs.amplify.aws/lib/datastore/getting-started/q/platform/js/",
 				"icon": "https://d0.awsstatic.com/logos/powered-by-aws-white.png",
 				"description": "Amplify DataStore provides a programming model for leveraging shared and distributed data without writing additional code for offline and online scenarios, which makes working with distributed, cross-user data just as simple as working with local-only data. AWS Amplify Documentation",
-				"Categories": ["L", 41],
+				"Categories": [
+					"L",
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -584,7 +746,10 @@
 				"url": "https://collabs.readthedocs.io/en/latest/",
 				"icon": "https://collabs.readthedocs.io/en/latest/_static/favicon.ico",
 				"description": "Collabs Documentation — Collabs  documentation",
-				"Categories": ["L", 41],
+				"Categories": [
+					"L",
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -598,7 +763,13 @@
 				"url": "https://www.ditto.com",
 				"icon": "https://avatars.githubusercontent.com/u/37997887?s=500&v=4",
 				"description": "Edge-native sync platform with an offline-first embedded database, CRDT-powered conflict resolution, and automatic peer-to-peer mesh networking. Sync data in real time across mobile, web, desktop, IoT, and server apps over Bluetooth LE, P2P WiFi, LAN, and the cloud.",
-				"Categories": ["L", 41, 39, 40, 44],
+				"Categories": [
+					"L",
+					41,
+					39,
+					40,
+					44
+				],
 				"Uses": null
 			}
 		},
@@ -612,7 +783,10 @@
 				"url": "https://tiptap.dev/hocuspocus/",
 				"icon": "https://avatars.githubusercontent.com/u/45042178?s=500&v=4",
 				"description": "Tiptap is a suite of open source content editing and real-time collaboration tools for developers building apps like Notion or Google Docs.",
-				"Categories": ["L", 41],
+				"Categories": [
+					"L",
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -626,7 +800,10 @@
 				"url": "https://jamsocket.com/",
 				"icon": "https://jamsocket.com/favicon.svg",
 				"description": "The platform for scaling sync engines, based on the infra behind Figma and Google Docs. With first class support for Y-Sweet, a Yjs realtime sync engine.",
-				"Categories": ["L", 41],
+				"Categories": [
+					"L",
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -640,7 +817,10 @@
 				"url": "https://liveblocks.io/realtime-apis/storage",
 				"icon": "https://liveblocks.io/favicon.svg",
 				"description": "Liveblocks Storage is a realtime sync engine designed for multiplayer creative tools such as Figma, Pitch, and Spline.",
-				"Categories": ["L", 41],
+				"Categories": [
+					"L",
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -654,7 +834,10 @@
 				"url": "https://liveblocks.io/realtime-apis/yjs",
 				"icon": "https://liveblocks.io/favicon.svg",
 				"description": "Liveblocks Yjs is a realtime sync engine designed for collaborative text editors such as Notion and Google Docs.",
-				"Categories": ["L", 41],
+				"Categories": [
+					"L",
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -668,7 +851,10 @@
 				"url": "https://logux.org",
 				"icon": "https://logux.org/branding/logo-dark.svg",
 				"description": "Logux is a client-server communication tool for collaborative web applications with optimistics UI, offline first and live updates",
-				"Categories": ["L", 41],
+				"Categories": [
+					"L",
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -682,7 +868,10 @@
 				"url": "https://loro.dev/",
 				"icon": "https://loro.dev/favicon.ico",
 				"description": "Loro - Reimagine state management with CRDTs | Built for local-first software.",
-				"Categories": ["L", 41],
+				"Categories": [
+					"L",
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -696,7 +885,10 @@
 				"url": "https://replicache.dev",
 				"icon": "https://replicache.dev/icons/favicon-32x32.png",
 				"description": "Replicache is a client-side datastore and sync framework for building local-first web apps. It works with most backend stacks.",
-				"Categories": ["L", 41],
+				"Categories": [
+					"L",
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -710,7 +902,10 @@
 				"url": "https://sockethub.org",
 				"icon": "http://sockethub.org/favicon.ico",
 				"description": "The polyglot solution to the federated social web",
-				"Categories": ["L", 41],
+				"Categories": [
+					"L",
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -724,7 +919,10 @@
 				"url": "https://yjs.dev",
 				"icon": "https://avatars.githubusercontent.com/u/45042178?s=200&v=4",
 				"description": "Yjs Shared Editing",
-				"Categories": ["L", 41],
+				"Categories": [
+					"L",
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -738,7 +936,10 @@
 				"url": "https://jamsocket.com/y-sweet",
 				"icon": "https://demos.y-sweet.dev/icon.png",
 				"description": "Y-Sweet is an open source Yjs realtime sync engine with built in storage to S3. Designed for collaborative design and text editors such as Figma and Google Docs.",
-				"Categories": ["L", 41],
+				"Categories": [
+					"L",
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -752,7 +953,10 @@
 				"url": "https://github.com/LegendApp/legend-state",
 				"icon": "https://avatars.githubusercontent.com/u/60373862?s=192&v=4",
 				"description": "Legend-State is a super fast and powerful state library that enables fine-grained reactivity and easy automatic persistence - LegendApp/legend-state",
-				"Categories": ["L", 41],
+				"Categories": [
+					"L",
+					41
+				],
 				"Uses": null
 			}
 		},
@@ -850,7 +1054,11 @@
 				"url": "https://github.com/apankrat/nullboard",
 				"icon": "https://nullboard.io/extras/favicon-16.png",
 				"description": "Nullboard is a minimalist take on a kanban board / a task list manager, designed to be compact, readable and quick in use.",
-				"Categories": ["L", 37, 43],
+				"Categories": [
+					"L",
+					37,
+					43
+				],
 				"Uses": null
 			}
 		},
@@ -864,7 +1072,12 @@
 				"url": "https://github.com/TiddlyWiki/TiddlyWiki5",
 				"icon": "https://avatars.githubusercontent.com/u/79505?s=200&v=4",
 				"description": "TiddlyWiki is a complete interactive wiki in JavaScript. It can be used as a single HTML file in the browser or as a powerful Node.js application. It is highly customisable - the entire user interface is itself implemented in hackable WikiText.",
-				"Categories": ["L", 2, 37, 12],
+				"Categories": [
+					"L",
+					2,
+					37,
+					12
+				],
 				"Uses": null
 			}
 		},
@@ -878,7 +1091,11 @@
 				"url": "https://soukai.js.org",
 				"icon": "https://soukai.js.org/img/logo.svg",
 				"description": "A refreshing JavaScript ODM for Solid, IndexedDB, and more.",
-				"Categories": ["L", 37, 39],
+				"Categories": [
+					"L",
+					37,
+					39
+				],
 				"Uses": null
 			}
 		},
@@ -892,7 +1109,10 @@
 				"url": "https://www.pysheets.app/",
 				"icon": "https://pysheets.app/favicon.ico",
 				"description": "A spreadsheet application powered by Python that works locally in your browser.",
-				"Categories": ["L", 37],
+				"Categories": [
+					"L",
+					37
+				],
 				"Uses": null
 			}
 		},
@@ -906,7 +1126,10 @@
 				"url": "https://umai.noeldemartin.com",
 				"icon": "https://noeldemartin.com/logos/umai-small.svg",
 				"description": "A local-first recipe manager application.",
-				"Categories": ["L", 37],
+				"Categories": [
+					"L",
+					37
+				],
 				"Uses": null
 			}
 		},
@@ -920,7 +1143,12 @@
 				"url": "https://mysqlsync.com",
 				"icon": "https://mysqlsync.com/wp-content/uploads/2025/04/cropped-Logo.jpg",
 				"description": "A synchronization solution that connects MySQL with mobile applications, which can reuse the same database schema in a local SQLite instance and sync automatically in both directions.",
-				"Categories": ["L", 37, 41, 40],
+				"Categories": [
+					"L",
+					37,
+					41,
+					40
+				],
 				"Uses": null
 			}
 		},
@@ -934,7 +1162,10 @@
 				"url": "https://expensinator.com",
 				"icon": "https://expensinator.com/assets/images/logo.png",
 				"description": "Expensinator is a simple, local first expense management tool that helps you track, categorize, and analyze your spending habits with ease.",
-				"Categories": ["L", 38],
+				"Categories": [
+					"L",
+					38
+				],
 				"Uses": null
 			}
 		},
@@ -948,7 +1179,10 @@
 				"url": "https://myinvoices.online",
 				"icon": "https://myinvoices.online/assets/img/logo.svg",
 				"description": "The perfect billing solution designed specifically for freelancers, small business owners, and independent developers. Manage your invoices professionally without the complexity of enterprise software.",
-				"Categories": ["L", 38],
+				"Categories": [
+					"L",
+					38
+				],
 				"Uses": null
 			}
 		},
@@ -962,8 +1196,14 @@
 				"url": "https://locu.app",
 				"icon": "https://avatars.githubusercontent.com/u/106989065?s=200&v=4",
 				"description": "The next-generation productivity app built for makers. Combine your tasks, notes, and focus sessions into one unified workspace designed for maximum execution and deep work.",
-				"Categories": ["L", 2, 43],
-				"Uses": [54]
+				"Categories": [
+					"L",
+					2,
+					43
+				],
+				"Uses": [
+					54
+				]
 			}
 		},
 		{
@@ -976,7 +1216,10 @@
 				"url": "https://backwater.systems/finance/",
 				"icon": "https://backwater.systems/finance/images/logo.256.png",
 				"description": "A simple, powerful local-first personal finance tool",
-				"Categories": ["L", 38],
+				"Categories": [
+					"L",
+					38
+				],
 				"Uses": null
 			}
 		},
@@ -990,7 +1233,11 @@
 				"url": "https://iroh.computer/",
 				"icon": "https://iroh.computer/favicon.ico",
 				"description": "P2P Networking: Iroh is a peer-to-peer networking library that dials public keys instead of IP addresses. Devices connect directly via hole-punching wherever possible, falling back to relays when they can't, so connections keep working as machines move between networks.",
-				"Categories": ["L", 40, 44],
+				"Categories": [
+					"L",
+					40,
+					44
+				],
 				"Uses": null
 			}
 		},
@@ -1018,7 +1265,29 @@
 				"url": "https://offline.ltd/",
 				"icon": "https://offline.ltd/apple-touch-icon.png",
 				"description": "Personalized single-file HTML tools (“Swiss Knives”) forged to your life. One purchase, one self-contained HTML file you own and run fully offline forever — no account, no cloud, no phone-home. Tools and interconnected Blades share local memory; the file ages with use (Patina).",
-				"Categories": ["L", 2, 12, 43],
+				"Categories": [
+					"L",
+					2,
+					12,
+					43
+				],
+				"Uses": null
+			}
+		},
+		{
+			"id": 87,
+			"fields": {
+				"Main_Category": 1,
+				"Title": "BriskToolkit",
+				"slug": "brisktoolkit",
+				"author": "BriskToolkit",
+				"url": "https://brisktoolkit.com/",
+				"icon": "https://brisktoolkit.com/icon.svg",
+				"description": "Suite of 20 zero-upload, offline-capable browser micro-tools (IRS Form 990 Schedule B, multi-POS consignment splits, HOA weighted quorum, ADA rough-in, and more) running locally in browser RAM/localStorage with per-tool Service Workers and 121 public benchmark vectors.",
+				"Categories": [
+					"L",
+					38
+				],
 				"Uses": null
 			}
 		}
