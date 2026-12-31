@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "Lineara",
+                        "author": "Powerdigix",
+                        "url": "https://powerdigix.com/lineara/",
+                        "icon": "https://raw.githubusercontent.com/powerdigix/lineara/main/assets/img/lineara-icon.png",
+                        "description": "Local-first genealogy application for Windows with GEDCOM import/export and shared family-tree collaboration through a network folder. Proprietary; free for personal and non-commercial use."
                     }
                 ]
             }
