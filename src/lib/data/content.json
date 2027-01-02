@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "FineDot",
+                        "author": "Peng Pan",
+                        "url": "https://finedot.app",
+                        "icon": "https://finedot.app/apple-touch-icon.png",
+                        "description": "Native Apple Silicon Mac-to-Mac remote desktop over direct end-to-end encrypted LAN or Tailscale with zero cloud relay or account required."
                     }
                 ]
             }
