@@ -749,6 +749,13 @@
                         "url": "https://asermu.com",
                         "icon": "https://asermu.com/icons/icon-192x192.png",
                         "description": "Offline-first novel writing app with plotting and worldbuilding tools. Manuscripts are stored on-device in IndexedDB."
+                    },
+                    {
+                        "title": "Automater Mini",
+                        "author": "AUTOMATER.ai",
+                        "url": "https://automater.ai/mini/",
+                        "icon": "https://raw.githubusercontent.com/automater-ai/wingsuit/main/docs/media/mini-logo.png",
+                        "description": "Voice-first desktop bar with local dictation and local search of AI chats. Open source (MPL-2.0), no account required, Windows, macOS and Linux."
                     }
                 ]
             }
